@@ -15,9 +15,9 @@ jobs:
       with:
         fetch-depth: 0
     - name: Cache Coursier
-      uses: coursier/cache-action@v8.1.1
+      uses: coursier/cache-action@v9.0.1
     - name: Scala-cli setup
-      uses: VirtusLab/scala-cli-setup@v1.18.0
+      uses: VirtusLab/scala-cli-setup@v1.19.0
     - run: |
         ./.github/workflows/import-gpg.sh
           scala-cli --power publish .
